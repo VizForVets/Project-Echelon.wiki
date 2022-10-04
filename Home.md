@@ -17,7 +17,7 @@ Project Echelon currently has the dashboard embedded [on their website.](https:/
 
 Here is a picture of the final product:
 
-<img style="display: block; margin-left: auto; margin-right: auto" src="https://user-images.githubusercontent.com/103294367/193706597-b38bf3b2-f78f-4a4b-a7bd-cc697f572a19.png">
+<img src="https://user-images.githubusercontent.com/103294367/193706597-b38bf3b2-f78f-4a4b-a7bd-cc697f572a19.png">
 
     
     
