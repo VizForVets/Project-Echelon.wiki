@@ -15,7 +15,7 @@ Project Echelon currently has the dashboard embedded [on their website.](https:/
 
 ## Data
 
-[Here is a link](https://github.com/VizForVets/Project-Echelon/tree/main/data) to the survey data for this project.
+[Here is a link](https://github.com/VizForVets/Project-Echelon/raw/main/data/Project%20Echelon%202021%20Annual%20Report%20Survey%20(Responses).xlsx) to the survey data for this project.
 
 Annual reports can be located [here.](https://github.com/VizForVets/Project-Echelon/tree/main/annual%20reports)
 
