@@ -13,6 +13,12 @@ The Veterans Advocacy TUG completed a project that synthesized various pieces of
 
 Project Echelon currently has the dashboard embedded [on their website.](https://www.projectechelon.org/mission.html)
 
+## Data
+
+[Here is a link](https://github.com/VizForVets/Project-Echelon/tree/main/data) to the survey data for this project.
+
+Annual reports can be located [here.](https://github.com/VizForVets/Project-Echelon/tree/main/annual%20reports)
+
 ## Deliverables
 
 Here is a picture of the final product:
